@@ -11,3 +11,16 @@ button {
   font-size: 16px;
   cursor: pointer;
 }
+/* Responsive container: centers content and limits max width */
+.container {
+  max-width: 1200px;     /* Limits container width on large screens */
+  margin: 0 auto;        /* Centers container horizontally */
+  padding: 0 1rem;       /* Adds horizontal padding */
+}
+
+/* Adjust padding on smaller screens (like tablets and phones) */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 0.5rem;   /* Less padding on smaller devices */
+  }
+}
